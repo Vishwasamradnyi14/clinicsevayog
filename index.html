@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevayog Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="leaf-icons">
+                    <i class="fa-solid fa-leaf light-leaf"></i>
+                    <i class="fa-solid fa-leaf dark-leaf"></i>
+                </div>
+                <span class="text-dark">Sevayog</span> <span class="text-green">Clinic</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#appointment">Appointment</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="dashboard.html" class="dashboard-link">Dashboard</a></li>
+            </ul>
+
+            <div class="nav-right">
+                <button class="btn-menu green-bg"><i class="fa-solid fa-bars"></i></button>
+                <div class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container relative">
+
+            <div class="hero-content">
+                <div class="hero-logo-large">
+                    <div class="leaf-icons-large">
+                        <i class="fa-solid fa-leaf light-leaf"></i>
+                        <i class="fa-solid fa-leaf dark-leaf"></i>
+                    </div>
+                    <span class="text-dark">Sevayog</span> <span class="text-green">Clinic</span>
+                </div>
+
+                <h1>Affordable & Quick<br>Healthcare for Everyone</h1>
+                <p>Providing compassionate and quality healthcare in rural areas.</p>
+                <div class="hero-buttons">
+                    <a href="#appointment" class="btn btn-green-gradient">Book Appointment</a>
+                    <a href="tel:9623551008" class="btn btn-white text-green"><i class="fa-solid fa-phone"></i> Call
+                        Now</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="main-content-area">
+
+        <!-- About & Doctor Row -->
+        <div class="container relative">
+            <section class="content-card about-doctor-row" id="about">
+                <div class="about-us-detailed">
+                    <h2 class="about-heading">About Us</h2>
+                    <div class="divider-short"></div>
+
+                    <p class="about-text"><strong>Sevayog Clinic</strong> is a day care clinic providing<br>general and
+                        physician services.</p>
+                    <p class="about-text">We focus on <strong>affordable</strong>, quick, and quality<br>healthcare in
+                        rural areas.</p>
+                    <p class="about-text mission-text"><span class="text-green fw-bold">Mission:</span> To deliver
+                        quality healthcare<br>with compassion and care.</p>
+
+                    <ul class="about-checklist">
+                        <li><i class="fa-solid fa-square-check text-green"></i> <strong>Affordable</strong> & Quick
+                            Medical Services</li>
+                        <li><i class="fa-solid fa-square-check text-green"></i> <strong>Experienced</strong> General
+                            Physician</li>
+                        <li><i class="fa-solid fa-square-check text-green"></i> <strong>Compassionate</strong> &
+                            Compassionate Care</li>
+                    </ul>
+                </div>
+
+                <div class="meet-doctor-container">
+                    <div class="meet-doctor-card">
+                        <div class="card-top-text">
+                            <h3>Meet Our Doctor</h3>
+                            <div class="divider-short-green"></div>
+                        </div>
+
+                        <div class="doc-image-wrapper">
+                            <img src="doctor.png" alt="Dr. Kuber Patil">
+                        </div>
+
+                        <div class="doc-info-detailed">
+                            <h4>Dr. Kuber Patil</h4>
+                            <span class="doc-subtitle">General Physician</span>
+
+                            <div class="exp-badge">
+                                <i class="fa-solid fa-briefcase"></i> <strong>15+ Years Experience</strong>
+                            </div>
+
+                            <ul class="doc-checklist">
+                                <li><i class="fa-solid fa-check"></i> General Checkup & Physician Services</li>
+                                <li><i class="fa-solid fa-check"></i> Experienced and Compassionate Care.</li>
+                                <li><i class="fa-solid fa-check"></i> Serving the Local Community</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Services Row -->
+        <div class="container relative">
+            <section class="content-card services-row" id="services">
+                <div class="section-header">
+                    <h2>Our Services</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="icon-wrapper green-light"><i class="fa-solid fa-stethoscope"></i></div>
+                        <h4>General Checkup</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-wrapper green-light"><i class="fa-solid fa-kit-medical"></i></div>
+                        <h4>Emergency Care</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-wrapper blue-light"><i class="fa-solid fa-microscope"></i></div>
+                        <h4>Laboratory Tests</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-wrapper blue-light"><i class="fa-solid fa-pills"></i></div>
+                        <h4>Pharmacy</h4>
+                    </div>
+                    <div class="service-card">
+                        <div class="icon-wrapper red-light"><i class="fa-solid fa-suitcase-medical"></i></div>
+                        <h4>First Aid</h4>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Facilities & Appointment Row -->
+        <div class="container relative">
+            <section class="content-card facilities-appointment-row">
+
+                <div class="facilities">
+                    <div class="section-header">
+                        <h2>Facilities</h2>
+                        <div class="divider"></div>
+                    </div>
+                    <div class="facilities-grid">
+                        <div class="facility-card">
+                            <i class="fa-regular fa-calendar-check text-green"></i>
+                            <div>
+                                <h5>24/7</h5>
+                                <span>Emergency Service</span>
+                            </div>
+                        </div>
+                        <div class="facility-card">
+                            <i class="fa-solid fa-user-doctor text-green"></i>
+                            <div>
+                                <h5>Experienced</h5>
+                                <span>Doctor</span>
+                            </div>
+                        </div>
+                        <div class="facility-card">
+                            <i class="fa-solid fa-flask-vial text-green"></i>
+                            <div>
+                                <h5>Laboratory</h5>
+                                <span>Testing</span>
+                            </div>
+                        </div>
+                        <div class="facility-card">
+                            <i class="fa-solid fa-house-medical text-green"></i>
+                            <div>
+                                <h5>In-house</h5>
+                                <span>Pharmacy</span>
+                            </div>
+                        </div>
+                        <div class="facility-card">
+                            <i class="fa-solid fa-truck-medical text-green"></i>
+                            <div>
+                                <h5>11 Laboratory</h5>
+                                <span>Testing</span>
+                            </div>
+                        </div>
+                        <div class="facility-card">
+                            <i class="fa-solid fa-bed text-green"></i>
+                            <div>
+                                <h5>Clean</h5>
+                                <span>Patient Rooms</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="appointment" id="appointment">
+                    <div class="appointment-card glass-card">
+                        <h3>Book Appointment</h3>
+                        <form id="bookingForm">
+                            <input type="text" placeholder="Patient Name" required>
+                            <input type="text" placeholder="Phone Number" required>
+                            <input type="email" placeholder="Email (optional)">
+
+                            <div class="form-row-2">
+                                <div class="input-with-icon">
+                                    <i class="fa-solid fa-calendar text-green"></i>
+                                    <input type="date" id="date" required>
+                                </div>
+                                <select id="time" required>
+                                    <option value="" disabled selected>Select Time:</option>
+                                    <option value="morning">Morning</option>
+                                    <option value="evening">Evening</option>
+                                </select>
+                            </div>
+
+                            <input type="text" placeholder="Problem/Reason (optional)">
+
+                            <div id="formMessage" class="checkbox-group hidden" style="display: none;">
+                                <i class="fa-solid fa-square-check text-green"></i>
+                                <span>Appointment Successful!</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-green full-width">Book Appointment</button>
+
+                            <button type="button" class="btn btn-ghost full-width text-green mt-1">
+                                <i class="fa-brands fa-whatsapp"></i> Book on WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="container relative">
+            <section class="content-card contact-section" id="contact">
+                <div class="section-header" style="text-align: center;">
+                    <h2>Contact Us</h2>
+                    <div class="divider" style="margin: 8px auto 40px auto;"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <h4>Address</h4>
+                        <p>Aitawade BK,</p>
+                        <p>Tal-Walwa, District-Sangli</p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h4>Contact Information</h4>
+                        <p class="contact-detail"><i class="fa-solid fa-phone text-green"></i> +91 9623551008</p>
+                        <p class="contact-detail"><i class="fa-regular fa-envelope text-green"></i> kbpatil912@gmail.com
+                        </p>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fa-regular fa-clock"></i></div>
+                        <h4>Working Hours</h4>
+                        <p><strong>Mon - Sat:</strong><br>9:30 AM - 1:00 PM<br>6:00 PM - 9:30 PM</p>
+                        <p class="mt-1"><strong>Sunday:</strong> 10:00 AM - 12:00 PM<br><span
+                                style="font-size: 12px; color: var(--text-muted);">(Evening closed)</span></p>
+                    </div>
+
+                    <div class="contact-card map-card">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3809.5218047970423!2d74.3314!3d17.2023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDEyJzA4LjMiTiA3NMKwMTknNTMuMCJF!5e0!3m2!1sen!2sin!4v1620000000000!5m2!1sen!2sin"
+                            width="100%" height="150" style="border:0; border-radius: 8px; margin-bottom: 15px;"
+                            allowfullscreen="" loading="lazy"></iframe>
+                        <button class="btn btn-green full-width"><i class="fa-solid fa-diamond-turn-right"></i> Get
+                            Directions</button>
+                    </div>
+                </div>
+
+                <!-- Assistance Banner -->
+                <div class="assistance-banner">
+                    <div class="assistance-text">
+                        <h3>Need Assistance?</h3>
+                        <div class="divider"></div>
+                        <p>Call us to book an appointment or get more<br>information about our services.</p>
+                    </div>
+                    <a href="tel:9623551008" class="btn btn-green btn-large"><i class="fa-solid fa-phone"></i> Call +91
+                        9623551008</a>
+                </div>
+            </section>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
